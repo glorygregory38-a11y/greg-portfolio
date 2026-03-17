@@ -1,0 +1,46 @@
+OKOLIE GLORY
+Full-Stack Developer
+
+Email: glorygregory38@gmail.com
+Phone: 08088610372
+GitHub: https://github.com/glorygregory38-a11y
+LinkedIn: https://www.linkedin.com/in/glory-okolie-84257a3aa/
+
+PROFESSIONAL SUMMARY
+Full-stack developer focused on building modern, responsive web experiences with
+clean interfaces and dependable implementation. Comfortable working across the
+frontend and backend using Next.js, React.js, TypeScript, Tailwind CSS, and
+Node.js. Enjoys turning business ideas into polished digital products that are
+clear, credible, and easy to use.
+
+TECHNICAL SKILLS
+Frontend: Next.js, React.js, TypeScript, Tailwind CSS, Responsive UI
+Backend: Node.js, Server-side logic, API integration
+Tools: Git, Deployment workflows, Performance-minded development
+Strengths: Landing pages, business websites, UI polish, maintainable code
+
+EDUCATION
+University of Nigeria, Nsukka (UNN)
+B.Eng. Electrical Engineering
+2020 - 2025
+First Class Honours
+
+SELECTED PROJECTS
+Eloquent Exchange
+Stack: Next.js, Tailwind CSS, TypeScript
+Live Preview: https://www.eloquent-exchange.com/
+Built a modern business website for a financial exchange brand with a polished
+visual presentation and clear information architecture. Focused on responsive
+layout, brand credibility, and a smooth cross-device experience.
+
+Fitness Space
+Stack: React.js, Node.js
+Live Preview: https://fitness-space-ng.netlify.app/
+Built a modern landing page for a fitness application with energetic visuals and
+clear content flow. Emphasized mobile-friendly structure, modern design, and an
+easy-to-navigate interface.
+
+ADDITIONAL INFORMATION
+Available for freelance, contract, and full-time opportunities.
+More projects, work experience, certifications, and references can be added as
+they become available.
